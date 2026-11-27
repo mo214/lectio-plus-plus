@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Lectio+",
+  "version": "2.1",
+  "description": "Tools for Lectio",
+
+  "icons": {
+    "16": "icons/OG_logo.png",
+    "48": "icons/OG_logo.png",
+    "128": "icons/OG_logo.png"
+  },
+
+  "action": {
+    "default_popup": "popup.html"
+  },
+
+  "content_scripts": [
+    {
+      "matches": ["*://*.lectio.dk/*"],
+      "js": ["content.js"]
+    }
+  ]
+}
